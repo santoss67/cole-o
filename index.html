@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel do Colecionador</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎯 Painel do Colecionador</h1>
+  </header>
+
+  <div class="container">
+    <aside>
+      <h2>📋 Cadastro</h2>
+      <input type="text" id="nome" placeholder="Nome do item" required />
+
+      <select id="categoria" required>
+        <option value="">Selecione a categoria...</option>
+        <option>Livros</option>
+        <option>Revistas</option>
+        <option>Carros de Corrida</option>
+        <option>Antiguidades</option>
+        <option>Moedas</option>
+        <option>Action Figures</option>
+        <option>Brinquedos Antigos</option>
+        <option>Quadrinhos</option>
+        <option>Vinis / Discos</option>
+        <option>Cartas / Figurinhas</option>
+        <option>Instrumentos Musicais</option>
+        <option>Máquinas Fotográficas</option>
+        <option>Relógios</option>
+        <option>Artefatos de Guerra</option>
+        <option>Roupas Históricas</option>
+        <option>Miniaturas</option>
+        <option>Modelos de Aviões</option>
+        <option>Modelos de Trens</option>
+        <option>Modelos de Barcos</option>
+        <option>Outros</option>
+      </select>
+
+      <input type="number" id="ano" placeholder="Ano" />
+      <input type="number" id="valor" placeholder="Valor estimado (R$)" />
+      <input type="text" id="condicao" placeholder="Condição (novo, usado...)" />
+      <input type="text" id="local" placeholder="Local de armazenamento" />
+      <textarea id="descricao" placeholder="Descrição detalhada"></textarea>
+      <input type="file" id="imagem" accept="image/*" />
+      <button id="salvarBtn">➕ Adicionar Item</button>
+
+      <h3>🔍 Filtros</h3>
+      <input type="text" id="busca" placeholder="Buscar por nome..." />
+      <select id="filtroCategoria">
+        <option value="">Todas as categorias</option>
+      </select>
+      <select id="ordenarPor">
+        <option value="nome">Ordenar por Nome</option>
+        <option value="categoria">Categoria</option>
+        <option value="ano">Ano</option>
+        <option value="valor">Valor</option>
+      </select>
+    </aside>
+
+    <main>
+      <div class="estatisticas">
+        <div class="card-estat">
+          <h4>Total de Itens</h4>
+          <p id="totalItens">0</p>
+        </div>
+        <div class="card-estat">
+          <h4>Categorias</h4>
+          <p id="totalCategorias">0</p>
+        </div>
+        <div class="card-estat">
+          <h4>Valor Total (R$)</h4>
+          <p id="valorTotal">0</p>
+        </div>
+      </div>
+
+      <h2>🗂️ Coleção</h2>
+      <div id="lista" class="grid"></div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="fecharModal">&times;</span>
+      <img id="modalImagem" src="" alt="" />
+      <h2 id="modalTitulo"></h2>
+      <p id="modalDescricao"></p>
+      <p id="modalAno"></p>
+      <p id="modalValor"></p>
+      <p id="modalCondicao"></p>
+      <p id="modalLocal"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 - Sistema de Colecionador Pro</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
